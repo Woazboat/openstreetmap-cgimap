@@ -141,8 +141,7 @@ uint64_t pgsql_update::get_bbox_size_limit(osm_user_id_t uid)
 
 pgsql_update::factory::factory(const po::variables_map &opts)
   : m_connection(connect_db_str(opts)),
-    m_api_write_disabled(false),
-    m_errorhandler(m_connection) {
+    m_api_write_disabled(false) {
 
   check_postgres_version(m_connection);
   m_connection.set_client_encoding("utf8");

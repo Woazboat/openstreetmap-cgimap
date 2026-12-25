@@ -973,8 +973,7 @@ void readonly_pgsql_selection::fetch_changesets(const std::set< osm_changeset_id
 }
 
 readonly_pgsql_selection::factory::factory(const po::variables_map &opts)
-    : m_connection(connect_db_str(opts)),
-      m_errorhandler(m_connection) {
+    : m_connection(connect_db_str(opts)) {
 
   check_postgres_version(m_connection);
 

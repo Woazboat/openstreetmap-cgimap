@@ -94,7 +94,6 @@ public:
 
   private:
     pqxx::connection m_connection;
-    pqxx::quiet_errorhandler m_errorhandler;
     std::set<std::string> m_prep_stmt;  // keeps track of already prepared statements
   };
 
